@@ -1,0 +1,16 @@
+# 忽略 Python 系統檔
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+train_images/
+test_images/
+path
+yolov8n.pt
+*.csv
+final_project_19_V2.ipynb
+.ipynb_checkpoints
+final_project_19_V2(1202).ipynb
+final_project_19_V2(efficentnetv2).ipynb
+final_project_19_V2(swin hub).ipynb
+final_project_19.ipynb
+target_name_meta.tsv
